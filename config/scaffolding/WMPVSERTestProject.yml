@@ -8,15 +8,34 @@ packages:
   gitUsername: Radhika82
   gitBranch: main
 - name: GithubPackageDebuglog
+  version: "2.0"
   gitServerName: SRC_RW_SER_SH
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: Radhika82
   gitBranch: main
 - name: upperfspackage
+  version: "5.0"
   gitServerName: srcCtrl_shared_bitbucket_Arti
   gitUrl: https://bitbucket.org/testartiibm
   gitUsername: artikhare
   gitBranch: master
+services:
+- serviceName: project.wmpvsertest.integrations:EdgeSERFlow
+  packages:
+  - name: WMPVSERTestProject
+    version: "1.0"
+  - name: upperfspackage
+    version: "5.0"
+  - name: GithubPackageDebuglog
+    version: "2.0"
+- serviceName: GithubPackageDebuglog:debuglogFS
+  packages:
+  - name: GithubPackageDebuglog
+    version: "2.0"
+- serviceName: pub.flow:debugLog
+  packages:
+  - name: WmPublic
+    version: 11.1.0.0.2110
 configurationVariables:
   jdbcfunc.SAPTxStore.failFastMode: false
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
