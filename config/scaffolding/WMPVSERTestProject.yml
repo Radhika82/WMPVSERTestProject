@@ -12,6 +12,11 @@ packages:
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: Radhika82
   gitBranch: main
+- name: upperfspackage
+  gitServerName: srcCtrl_shared_bitbucket_Arti
+  gitUrl: https://bitbucket.org/testartiibm
+  gitUsername: artikhare
+  gitBranch: master
 configurationVariables:
   jdbcfunc.SAPTxStore.failFastMode: false
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
