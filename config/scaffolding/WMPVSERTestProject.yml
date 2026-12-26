@@ -7,6 +7,11 @@ packages:
   gitUrl: https://github.com/Radhika82
   gitUsername: Radhika82
   gitBranch: main
+- name: GithubPackageDebuglog
+  gitServerName: SRC_RW_SER_SH
+  gitUrl: https://github.com/ArtiKhareNew
+  gitUsername: Radhika82
+  gitBranch: main
 configurationVariables:
   jdbcfunc.SAPTxStore.failFastMode: false
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
