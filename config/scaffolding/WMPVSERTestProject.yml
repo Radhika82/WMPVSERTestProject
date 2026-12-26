@@ -1,0 +1,12 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: WMPVSERTestProject
+  gitServerName: RW_SER_GH_PVT
+  gitUrl: https://github.com/Radhika82
+  gitUsername: Radhika82
+  gitBranch: main
+configurationVariables:
+  jdbcfunc.SAPTxStore.failFastMode: false
+  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
