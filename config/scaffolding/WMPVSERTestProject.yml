@@ -19,6 +19,11 @@ packages:
   gitUrl: https://bitbucket.org/testartiibm
   gitUsername: artikhare
   gitBranch: master
+- name: substractpackage
+  gitServerName: srcCtrl_gitlab_Sourabhshared
+  gitUrl: https://gitlab.com/ArtiKhareGitlab
+  gitUsername: sourabh-harkawat-0058QC744
+  gitBranch: newbranch
 services:
 - serviceName: project.wmpvsertest.integrations:EdgeSERFlow
   packages:
